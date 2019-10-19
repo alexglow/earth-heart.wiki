@@ -6,5 +6,5 @@ Welcome to the earth-heart wiki!
 [[plastics orgs n resources]]  
 
 ### CARBON  
-[[create]]  
+[[carbon create]]  
 [[carbon orgs n resources]]
