@@ -1,5 +1,7 @@
 I'm interested in ways of re-using PLA from 3D prints, without having to buy/build/maintain an extruder. Also, HDPE from milk jugs etc, and LDPE from plastic bags etc. (see [[materials]])
 
+One of the main things to keep in mind here is NOT PUTTING YOUR FINGERS ON THE HOT PLASTIC! I apparently can’t resist this, so my jeweler friend Cindy Clark has suggested “alligator tape” plus leather finger covers.
+
 ### EXTRUDING
 * [[hot glue gun]]: can we cram plastics down a hot glue gun and extrude it onto stuff??
 
