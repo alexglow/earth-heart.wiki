@@ -2,7 +2,7 @@ Welcome to the earth-heart wiki!
 
 ### PLASTICS 
 [[materials]]  
-[[experiments]]  
+[[plastic experiments]]  
 [[plastics orgs n resources]]  
 
 ### CARBON  
