@@ -1,10 +1,10 @@
 I'm interested in ways of re-using PLA from 3D prints, without having to buy/build/maintain an extruder.
 
 ### EXTRUDING
-[[hot glue gun]] – can we cram PLA down a hot glue gun and extrude it onto stuff??
+* [[hot glue gun]]: can we cram PLA down a hot glue gun and extrude it onto stuff??
 
 ### MOLDS
-[[mold – Oomoo]] – Smooth-On Oomoo 25 silicone mold material is heat-resistant, fast-curing, and a little squishy.  
-[[mold – QuikSteel]] – QuikSteel is a steel-infused epoxy which is very heat-resistant and drinking-water safe.  
-[[mold – wood]] – Johny Radio (of [Bayview BOOM](https://www.bayviewboom.org/)) has come up with a method using Kapton tape over sawn wood mold parts.  
-[[mold – crafty]] – I found a crafter's mold for creating resin pieces. It's made of an unidentified translucent plastic, and can handle melted HDPE and PLA without deforming. So far, it's my best option.
+* [[mold – crafty]]: I found a crafter's mold for creating resin pieces. It's made of an unidentified translucent plastic, and can handle melted HDPE and PLA without deforming. So far, it's my best option.  
+* [[mold – Oomoo]]: Smooth-On Oomoo 25 silicone mold material is heat-resistant, fast-curing, and a little squishy.  
+* [[mold – QuikSteel]]: QuikSteel is a steel-infused epoxy which is very heat-resistant and drinking-water safe.  
+* [[mold – wood]]: Johny Radio (of [Bayview BOOM](https://www.bayviewboom.org/)) has come up with a method using Kapton tape over sawn wood mold parts.  
