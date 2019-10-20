@@ -12,3 +12,9 @@
 * [People's Open Net](https://peoplesopen.net/): "a community-owned and -operated wireless network in Oakland, California. Open source, peer-to-peer internet"
 * [ThisAbles](https://thisables.com/en/): "conceived to allow people with special
 needs to enjoy the quality of life provided by IKEA products."
+* [BeSpecular](https://www.bespecular.com/): "BeSpecular is the best way to do a good deed so that even when you have a busy schedule, you can help someone who’s blind. As a blind/visually impaired person, you can ask text/voice questions and receive quick replies that are friendly and helpful."
+
+### food waste
+* [Food Runners](http://www.foodrunners.org/): "Food Runners picks up excess perishable and prepared food from businesses such as restaurants, caterers, bakeries, hospitals, event planners, corporate cafeterias, and hotels and delivers it directly to neighborhood food programs."  
+* [Replate](https://www.re-plate.org/): "Founded by a Syrian migrant who studied in Berkeley - Our technology platform enables businesses to schedule on-demand pickups for their surplus food. Replate’s food rescuers bring your donated food directly to those experiencing food insecurity in your community."  
+* [GoodrCo](https://twitter.com/TheGoodrCo): "We are a tech enabled food waste management company. Our logistics solution helps businesses reduce waste, save money & empower communities!"
