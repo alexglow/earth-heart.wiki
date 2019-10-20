@@ -2,6 +2,9 @@
 Prolly the best info source if you want to actively do something. H/t Andybot for this one. By a huge team of climate scholars.  
 [Summary of solutions by rank](https://www.drawdown.org/solutions-summary-by-rank) – there is also in-depth info on each one. This is why I got extra jazzed on solar & telepresence: actionable solutions for the kind of people who listen to me.  
 
+### 100% clean energy (bay area)
+* [CleanPowerSF](https://www.cleanpowersf.org/): $3 extra per month to go from the default (48% renewable energy) to 100%.
+
 ### good carbon credits?
 * [COTAP](https://cotap.org/): Carbon Offsets to Alleviate Poverty. Win-win-win: paying people to plant trees, very direct. H/t to Jes.  
 * [Nori](https://nori.com/): New, unproven... I heard about them through a podcast they did about UBI. Seems like decent folks.  
