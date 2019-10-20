@@ -9,9 +9,9 @@
 * [FoldScope](https://www.foldscope.com/): foldable paper microscope, ultra-affordable, incredibly well-designed, AWESOME!
 
 ### internetz
-* [People's Open Net](https://peoplesopen.net/): "a community-owned and -operated wireless network in Oakland, California. Open source, peer-to-peer internet"
+* [People's Open Net](https://peoplesopen.net/): "a community-owned and -operated wireless network in Oakland, California. Open source, peer-to-peer internet"  
 * [Interplanetary File System](https://ipfs.io/): "A peer-to-peer hypermedia protocol
-designed to make the web faster, safer, and more open." For example, Turkey blocks Wikipedia --> Turkish WP is mirrored on the IPFS --> humans in Turkey can access P2P Wikipedia stored on IPFS.
+designed to make the web faster, safer, and more open." For example, Turkey blocks Wikipedia --> Turkish WP is mirrored on the IPFS --> humans in Turkey can access P2P Wikipedia stored on IPFS. For example, internet goes out --> local humans can access each other's stored internetz.  
 
 ### be human
 * [ThisAbles](https://thisables.com/en/): "conceived to allow people with special
