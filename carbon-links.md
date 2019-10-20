@@ -1,3 +1,7 @@
+### [project drawdown!!!](https://www.drawdown.org/)
+Prolly the best info source if you want to actively do something. H/t Andybot for this one. By a huge team of climate scholars.  
+[Summary of solutions by rank](https://www.drawdown.org/solutions-summary-by-rank) – there is also in-depth info on each one. 
+
 ### good carbon credits?
 * [COTAP](https://cotap.org/): Carbon Offsets to Alleviate Poverty. Win-win-win: paying people to plant trees, very direct. H/t to Jes.  
 * [Nori](https://nori.com/): New, unproven... I heard about them through a podcast they did about UBI. Seems like decent folks.  
