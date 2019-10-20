@@ -10,10 +10,6 @@ By scraping and guiding the extruded PLA with a little piece of wood, I was able
 <img src="https://i.imgur.com/ih5KPSX.jpg" width="300"> 
 <img src="https://i.imgur.com/w1MW3nP.jpg" width="300">
 
-My SHD partner Cate Levey created the ramrod from a 1/4" wooden dowel:
-
-<img src="https://i.imgur.com/ulSVjy7.jpg" width="300">
-
 ### HDPE
 On the other hand, HDPE milk jugs can be easily cut into long strips. However, it melts at a higher temperature.  
 I stuck some of these strips down the glue gun, and they needed to basically sit inside the gun for 5-10 minutes and melt, at which point I could squeeze out a big squirt of HDPE into the mold. Again, I had to scrape the plastic into the molds with a little stick.    
@@ -30,3 +26,7 @@ The LDPE also comes out stringy, though, and cramming it down the glue gun with 
 Check out this tiny weird Earth made of recycled plastic poops!
 
 <img src="https://i.imgur.com/HCyU5vm.jpg" height="300"> <img src="https://i.imgur.com/4oqBzu0.jpg" width="300">
+
+CREDIT: My SHD partner Cate Levey created the ramrod from a 1/4" wooden dowel, which fit perfectly into the glue gun :)
+
+<img src="https://i.imgur.com/ulSVjy7.jpg" width="300">
