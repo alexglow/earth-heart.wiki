@@ -16,3 +16,7 @@ They should be miscible, but have [different structures and properties](https://
 * #7 / SOMETIMES PLA (check the label under the "7"): compostable cups / food containers, 3D printing filament – these behave differently!  
 Glass transition temp: 60ºC – immersing in hot water is a great way to shrink compostable containers and increase the material density, or make 3D-printed filament malleable.  
 Filament melt extrusion temp: 185-205ºC  
+
+3D printing filament is designed not to shrink, so I need to find out what the difference is between thetwo, before I try to mix them. Here's some compostable PLA cup material, shrunk on my hot plate:
+
+<img src="https://i.imgur.com/hFCPIu6.jpg" width="300">
