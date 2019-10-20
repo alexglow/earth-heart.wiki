@@ -16,3 +16,5 @@ Obviously, straight-up emitting less carbon is better. But, as COTAP says, a way
 
 ### positive banking
 * [Redwood Credit Union](https://www.redwoodcu.org/): investing in the local (Bay Area) community, in sustainability, etc.
+
+### [Carbon180 newsletter](https://carbon180.org/)
