@@ -6,3 +6,4 @@ I'm interested in ways of re-using PLA from 3D prints, without having to buy/bui
 ### MOLDS
 [[Oomoo mold]] – Smooth-On Oomoo 25 silicone mold material is heat-resistant, fast-curing, and a little squishy.  
 [[QuikSteel mold]] – QuikSteel is a steel-infused epoxy which is very heat-resistant and drinking-water safe.  
+[[wood mold]] – Johny Radio (of Bayview Boom) has come up with a method using Kapton tape over sawn wood mold parts.  
