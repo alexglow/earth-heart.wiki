@@ -23,4 +23,4 @@ needs to enjoy the quality of life provided by IKEA products."
 * [Replate](https://www.re-plate.org/): "Founded by a Syrian migrant who studied in Berkeley - Our technology platform enables businesses to schedule on-demand pickups for their surplus food. Replate’s food rescuers bring your donated food directly to those experiencing food insecurity in your community."  
 * [GoodrCo](https://twitter.com/TheGoodrCo): "We are a tech enabled food waste management company. Our logistics solution helps businesses reduce waste, save money & empower communities!"  
 
-PS... eliminating food waste is [good for carbon, too](https://www.drawdown.org/solutions-summary-by-rank)
+PS – eliminating food waste is [good for carbon, too](https://www.drawdown.org/solutions-summary-by-rank)
