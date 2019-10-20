@@ -1,0 +1,8 @@
+I'm interested in ways of re-using PLA from 3D prints, without having to buy/build/maintain an extruder.
+
+### EXTRUDING
+[[hot glue gun]] – can we cram PLA down a hot glue gun and extrude it onto stuff??
+
+### MOLDS
+[[Oomoo mold]] – Smooth-On Oomoo 25 silicone mold material is heat-resistant, fast-curing, and a little squishy.  
+[[QuikSteel mold]] – QuikSteel is a steel-infused epoxy which is very heat-resistant and drinking-water safe.  
