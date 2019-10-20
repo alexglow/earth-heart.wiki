@@ -1,1 +1,1 @@
-[Perpetual Plastic Project](https://www.perpetualplasticproject.com/#ppp1)
+[Perpetual Plastic Project](https://www.perpetualplasticproject.com/#ppp1) – "The Perpetual Plastic Project is an interactive plastic recycling installation where plastic waste is recycled on the spot into new products by 3D-printers."
