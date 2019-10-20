@@ -1,7 +1,7 @@
-I'm interested in ways of re-using PLA from 3D prints, without having to buy/build/maintain an extruder.
+I'm interested in ways of re-using PLA from 3D prints, without having to buy/build/maintain an extruder. Also, HDPE from milk jugs etc, and LDPE from plastic bags etc. (see [[materials]])
 
 ### EXTRUDING
-* [[hot glue gun]]: can we cram PLA down a hot glue gun and extrude it onto stuff??
+* [[hot glue gun]]: can we cram plastics down a hot glue gun and extrude it onto stuff??
 
 ### MOLDS
 * [[mold – crafty]]: I found a crafter's mold for creating resin pieces. It's made of an unidentified translucent plastic, and can handle melted HDPE and PLA without deforming. So far, it's my best option.  
