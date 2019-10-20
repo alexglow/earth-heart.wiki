@@ -3,8 +3,8 @@ Welcome to the earth-heart wiki!
 ### PLASTICS 
 [[materials]]  
 [[plastic experiments]]  
-[[plastics orgs n resources]]  
+[[plastic links]]  
 
 ### CARBON  
 [[carbon create]]  
-[[carbon orgs n resources]]
+[[carbon links]]
