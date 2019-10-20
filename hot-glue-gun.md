@@ -1,3 +1,4 @@
+Done at Science Hack Day SF 2019!  
 The glue gun I got for $7 operates at 380ºF.  
 I had to be careful using it with my plastic mold, since the tip will melt the mold.  
 
