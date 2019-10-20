@@ -29,4 +29,4 @@ Check out this tiny weird Earth made of recycled plastic poops!
 
 CREDIT: My SHD partner Cate Levey created the ramrod from a 1/4" wooden dowel, which fit perfectly into the glue gun :)
 
-<img src="https://i.imgur.com/ulSVjy7.jpg" width="300">
+<img src="https://i.imgur.com/ulSVjy7.jpg" height="300">
