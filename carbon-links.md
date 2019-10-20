@@ -1,7 +1,6 @@
 ### [project drawdown!!!](https://www.drawdown.org/)
 Prolly the best info source if you want to actively do something. H/t Andybot for this one. By a huge team of climate scholars.  
-[Summary of solutions by rank](https://www.drawdown.org/solutions-summary-by-rank) – there is also in-depth info on each one.  
-This is why I got extra jazzed on solar & telepresence: tools for the kind of people who listen to me.
+[Summary of solutions by rank](https://www.drawdown.org/solutions-summary-by-rank) – there is also in-depth info on each one. This is why I got extra jazzed on solar & telepresence: actionable solutions for the kind of people who listen to me.  
 
 ### good carbon credits?
 * [COTAP](https://cotap.org/): Carbon Offsets to Alleviate Poverty. Win-win-win: paying people to plant trees, very direct. H/t to Jes.  
