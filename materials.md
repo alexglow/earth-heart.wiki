@@ -2,10 +2,11 @@
 * #2 / HDPE / High Density Polyethylene: milk jugs, kefir bottles, some plastic bags  
 Melting point: 120-180ºC / 248-356ºF  
 Extrusion temp range: 350-500ºF  
-
-Neither should produce harmful fumes UNLESS you overheat and burn them.
  
 * #4 / LDPE / Low Density Polyethylene: some plastic bags  
+
+Neither form should produce harmful fumes, UNLESS you overheat and burn them.  
+They are miscible, but have different structures, so for best results, keep separate.
 
 ### PS
 * #6 / Polystyrene: Solo cups  
