@@ -5,6 +5,7 @@
 * [Felfil extruder](https://felfil.com/felfilevo-filament-extruder): Complete desktop extruder, from pellets or failed 3D prints. Open source.  
 * [Appropedia](https://www.appropedia.org/Plastics_recovery_manual_2): a wiki for plastic recycling. Good info.
 * [Refil](https://www.re-filament.com/): Buy recycled filament. Sometimes reclaimed stuff, also – excess rescued from destruction.  
+* [All3DP.com: filament recycling guide](https://all3dp.com/2/the-3d-printer-filament-recycler-s-guide/)
 
 ### sustainable plastic production
 * [Origin Materials](https://www.originmaterials.com/) – Cate told me about this at Science Hack Day: they take wood pulp/shavings and use microbes to turn it into PET plastic for bottles and stuff. (Used to be from feces, but apparently people didn't like drinking out of those bottles...)
