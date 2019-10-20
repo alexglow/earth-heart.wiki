@@ -6,7 +6,7 @@ Extrusion temp range: 350-500ºF
 * #4 / LDPE / Low Density Polyethylene: some plastic bags  
 
 Neither form should produce harmful fumes, UNLESS you overheat and burn them.  
-They are miscible, but have different structures, so for best results, keep separate.
+They should be miscible, but have [different structures and properties](https://www.polymersolutions.com/blog/differences-between-ldpe-and-hdpe/), so for best results, keep separate.
 
 ### PS
 * #6 / Polystyrene: Solo cups  
