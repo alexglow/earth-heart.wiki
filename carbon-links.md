@@ -9,6 +9,8 @@ Prolly the best info source if you want to actively do something. H/t Andybot fo
 * [COTAP](https://cotap.org/): Carbon Offsets to Alleviate Poverty. Win-win-win: paying people to plant trees, very direct. H/t to Jes.  
 * [Nori](https://nori.com/): New, unproven... I heard about them through a podcast they did about UBI. Seems like decent folks.  
 Obviously, straight-up emitting less carbon is better. But, as COTAP says, a way to "address your unavoidable CO2 emissions".
+* [Build Soil](https://twitter.com/BuildSoil/status/1506989493508661253): directly fund planting chestnut trees!
+* [wren.co](https://www.wren.co)? Apparently expensive. Worthy of more research.
 
 ### better internet / hosting
 * [ClickClean](http://www.clickclean.org/international/en/): "Find out if your favorite apps are powered by renewables or dirty energy!"  
