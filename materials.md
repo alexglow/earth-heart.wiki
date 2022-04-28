@@ -6,7 +6,9 @@ Extrusion temp range: 350-500ºF
 * #4 / LDPE / Low Density Polyethylene: some plastic bags  
 
 Neither form should produce harmful fumes, UNLESS you overheat and burn them.  
-They should be miscible, but have [different structures and properties](https://www.polymersolutions.com/blog/differences-between-ldpe-and-hdpe/), so for best results, keep separate.
+They should be miscible, but have [different structures and properties](https://www.polymersolutions.com/blog/differences-between-ldpe-and-hdpe/), so for best results, keep separate.  
+
+A note from @hikinghack on Discord, during my talk at OHS'22: "If you want to get stuff to stick to HDPE or LDPE or PP, try hitting it with a torch for a quick second, and then spraying alcohol on it, and it does some kinda magic thing to the surface of the plastic, and then glues or paints can stick! we do it at our lab after laser cutting to get spray paint to stick 🙂  (crafsman on youtube taught me this)"
 
 ### PS
 * #6 / Polystyrene: Solo cups  
