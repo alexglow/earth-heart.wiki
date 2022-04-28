@@ -14,6 +14,12 @@ A note from @hikinghack on Discord, during my talk at OHS'22: "If you want to ge
 * #6 / Polystyrene: Solo cups  
 * EPS (Expanded Polystyrene) = Styrofoam  
 
+### CDs
+* Old CDs can make beautiful mosaics or other accents!
+* You can boil them to get them to delaminate (split the layers apart), making it easier to cut them without cracking. Put the CD in a bowl, pour boiling water over it, and let sit for about five minutes. Remove it carefully and pull the layers apart.
+* From "Sarcastic Teddy Bear", during my OHS'22 talk: "Looks like CDs are primarily polycarbonate which can be lasered, but it's a burning, smokey mess at least in my experience with 5mm PC.  ~1mm CDs probably would be far less messy but the cuts would need some clean up as opposed to acrylic." – "My CO2 100 watt just burns them... but I wonder if other laser frequencies might be less messy."
+* From "hikinghack": "We laser cut cds to make keychains and do it from the non-shiny surface, but yeah it's not the easiest. Many passes at high speed 🙂"
+
 ### PLA
 * #7 / SOMETIMES PLA (check the label under the "7"): compostable cups / food containers, 3D printing filament – these behave differently!  
 Glass transition temp: 60ºC – immersing in hot water is a great way to shrink compostable containers and increase the material density, or make 3D-printed filament malleable.  
