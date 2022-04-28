@@ -17,11 +17,11 @@ A note from @hikinghack on Discord, during my talk at OHS'22: "If you want to ge
 ### CDs
 * Old CDs can make beautiful mosaics or other accents!
 * You can boil them to get them to delaminate (split the layers apart), making it easier to cut them without cracking. Put the CD in a bowl, pour boiling water over it, and let sit for about five minutes. Remove it carefully and pull the layers apart.
-* From Discord members, during my OHS'22 talk:
+* Laser-cutting seems very unpleasant, even if you account for the fumes. From Discord members, during my OHS'22 talk:
     * "Looks like CDs are primarily polycarbonate which can be lasered, but it's a burning, smokey mess at least in my experience with 5mm PC.  ~1mm CDs probably would be far less messy but the cuts would need some clean up as opposed to acrylic."
     * "My CO2 100 watt just burns them... but I wonder if other laser frequencies might be less messy."
     * "We laser cut cds to make keychains and do it from the non-shiny surface, but yeah it's not the easiest. Many passes at high speed 🙂"
-    * "My CO2 100 watt just burns them... but I wonder if other laser frequencies might be less messy."
+    * "My CO2 100 watt just burns them... but I wonder if other laser frequencies might be less messy... I didn't realize it was going to be all the much worse than acrylic, but it's just a gross smoke and leaves a charred mess on the edges."
 
 ### PLA
 * #7 / SOMETIMES PLA (check the label under the "7"): compostable cups / food containers, 3D printing filament – these behave differently!  
